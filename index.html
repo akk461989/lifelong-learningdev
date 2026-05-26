@@ -2457,24 +2457,24 @@
             document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;background:#0f172a;color:white;flex-direction:column;text-align:center;padding:20px;"><h1>⛔ Unauthorized Domain</h1><p>This platform is locked to a specific domain. Please contact the developer.</p></div>';
             throw new Error('Domain not authorized');
         }
-}
-        
-        document.addEventListener('contextmenu', e => e.preventDefault());
-        document.addEventListener('keydown', e => {
-            if (
-                (e.ctrlKey && (e.key === 'u' || e.key === 's')) ||
-                (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'C' || e.key === 'J')) ||
-                e.key === 'F12'
-            ) {
-                e.preventDefault();
-                return false;
-            }
-        });
-        
-        console.log('%c🛑 SECURE PLATFORM', 'color: red; font-size: 24px;');
-        console.log('%cInvestor Marketplace System Active', 'color: gold; font-size: 16px;');
-        console.log('%cDeveloper: developerhub881@gmail.com', 'color: cyan; font-size: 14px;');
-        console.log('%cPhone: +959670120351', 'color: cyan; font-size: 14px;');
+})();  // ← ဒီနေရာမှာ ထည့်ပေးလိုက်ပါ
+
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+    if (
+        (e.ctrlKey && (e.key === 'u' || e.key === 's')) ||
+        (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'C' || e.key === 'J')) ||
+        e.key === 'F12'
+    ) {
+        e.preventDefault();
+        return false;
+    }
+});
+
+console.log('%c🛑 SECURE PLATFORM', 'color: red; font-size: 24px;');
+console.log('%cInvestor Marketplace System Active', 'color: gold; font-size: 16px;');
+console.log('%cDeveloper: developerhub881@gmail.com', 'color: cyan; font-size: 14px;');
+console.log('%cPhone: +959670120351', 'color: cyan; font-size: 14px;');
 
     // ==================== UTILITY FUNCTIONS ====================
     function $(id) {
